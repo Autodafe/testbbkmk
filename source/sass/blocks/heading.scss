@@ -1,0 +1,70 @@
+.heading {
+  text-align: center;
+  // text-transform: uppercase;
+}
+
+.heading__title {
+  max-width: 270px;
+  margin: 0 auto;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+
+  font-weight: 900;
+  font-size: 30px;
+  line-height: 36px;
+
+  color: $color-white;
+
+  @media (min-width: $vp-768) {
+    max-width: 400px;
+    margin-bottom: 30px;
+
+    font-size: 36px;
+  }
+
+  &--index-width {
+    max-width: 480px;
+  }
+
+  &--catalog-margin {
+    margin-bottom: 24px;
+
+    @media (min-width: $vp-768) {
+      margin-bottom: 32px;
+    }
+  }
+
+  &--form-margin {
+    margin-bottom: 24px;
+
+    @media (min-width: $vp-768) {
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: $vp-1200) {
+      margin-bottom: 31px;
+    }
+  }
+
+  &--big-font {
+    @media (min-width: $vp-768) {
+      font-size: 30px;
+    }
+  }
+}
+
+.heading__description {
+  margin: 0 auto;
+  font-weight: 400;
+  font-size: 18px;
+  color: $color-bbb;
+
+
+  &--form-width {
+    max-width: 435px;
+  }
+
+  &--catalog-width {
+    max-width: 445px;
+  }
+}

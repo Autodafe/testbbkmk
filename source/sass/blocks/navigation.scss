@@ -1,0 +1,162 @@
+.navigation {
+  display: flex;
+  width: 100%;
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.navigation__list {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+
+  display: none;
+  width: 100%;
+  max-width: 545px;
+  margin: 0;
+  padding: 0;
+  margin-left: auto;
+
+  list-style: none;
+
+  // background-color: $color-background-header;
+  transform: translateY(-100%);
+
+  transition: transform 0.3s ease;
+
+  gap: 1px;
+
+  .is-open & {
+    display: grid;
+    max-width: none;
+
+    transform: translateY(0);
+    background-color: $color-background-header;
+  }
+
+  .no-js & {
+    position: relative;
+
+    display: grid;
+
+    transform: translateY(0);
+
+    transition: none;
+  }
+
+  @media (min-width: $vp-768) {
+    position: relative;
+    z-index: 0;
+
+    display: flex;
+
+    // background-color: $color-background-header;
+    transform: translateY(0);
+
+    transition: none;
+    margin-top: 35px;
+
+    gap: 0;
+  }
+}
+
+.navigation__title {
+  font-weight: 800;
+  font-size: 28px;
+  text-transform: uppercase;
+  color: $color-white;
+  margin: 0;
+
+  @media (min-width: $vp-768) {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+}
+
+.navigation__item {
+  box-shadow: 0 1px 0 rgba($color-light-black, 0.2), inset 0 1px 0 rgba($color-white, 0.2);
+
+  @media (min-width: $vp-768) {
+    display: flex;
+    justify-content: center;
+
+    box-shadow: none;
+  }
+
+  &:last-child {
+    @media (max-width: ($vp-768 - 1px)) {
+      background: linear-gradient(to bottom, rgba($color-black, 0) 90%, rgba($color-black, 0.2) 100%);
+    }
+  }
+
+  &:nth-child(4n - 1) {
+    @media (min-width: $vp-768) {
+      grid-column-start: 4;
+    }
+  }
+}
+
+.navigation__link {
+  display: block;
+  padding: 5px 60px 5px 10px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  color: $color-white;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  @media (min-width: $vp-768) {
+    // padding: 18px 20px 17px;
+
+    font-size: 13px;
+    line-height: 21px;
+    color: $color-white;
+
+
+    // background-color: $color-background-header;
+  }
+
+  &--current {
+    @media (min-width: $vp-768) {
+      color: $color-lighty-blue;
+    }
+  }
+
+  &:hover {
+    // background-color: $color-shakespeare;
+
+    @media (min-width: $vp-768) {
+      // color: $color-seagull;
+
+      // background-color: $color-white;
+      opacity: 0.6;
+    }
+  }
+
+  &:active {
+    color: rgba($color-white, 0.3);
+
+    // background-color: $color-shakespeare-darknest;
+
+    @media (min-width: $vp-768) {
+      color: $color-seagull;
+
+      // background-color: $color-white;
+    }
+  }
+
+  &:focus-visible {
+    outline: 3px $color-roman-coffee solid;
+
+    @media (min-width: $vp-768) {
+      color: $color-seagull;
+
+      // background-color: $color-white-smoke;
+      outline: none;
+    }
+  }
+}

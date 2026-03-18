@@ -1,0 +1,26 @@
+// Начните писать стили здесь
+// Переменные
+@import "./global/variables.scss";
+
+// Базовые стили
+@import "./global/fonts.scss";
+@import "./global/global.scss";
+@import "./global/utils.scss";
+
+// Блоки
+@import "blocks/page.scss";
+@import "blocks/page-body.scss";
+@import "blocks/content-wrapper.scss";
+@import "blocks/main-header.scss";
+@import "blocks/main-container.scss";
+@import "blocks/navigation.scss";
+@import "blocks/hero.scss";
+@import "blocks/advantages.scss";
+@import "blocks/heading.scss";
+@import "blocks/button.scss";
+@import "blocks/page-footer.scss";
+@import "blocks/social.scss";
+@import "blocks/burger-button.scss";
+@import "blocks/media-content.scss";
+@import "blocks/form.scss";
+@import "blocks/steps.scss";

@@ -1,0 +1,141 @@
+
+.form {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 80px;
+  margin-bottom: 151px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.form__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+
+  @media (min-width: $vp-768) {
+    flex-wrap: nowrap;
+  }
+}
+
+.form__field {
+  flex: 1 1 200px;
+  max-width: 370px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form__range-text {
+  color: $color-white;
+  font-size: 18px;
+}
+
+.form__range-value {
+  color: $color-white;
+  font-size: 18px;
+  margin-left: auto;
+  min-width: 50px;
+}
+
+.form__input,
+.form__select {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  background: $color-whisper-lightness;
+  border-radius: 3px;
+  border: 1px solid $color-white;
+  color: $color-ser;
+}
+
+.form__field--file {
+  @media (min-width: $vp-768) {
+    margin-right: 0;
+  }
+}
+
+.form__range-wrapper {
+  margin-left: auto;
+  margin-right: auto;
+
+  @media (min-width: $vp-768) {
+    width: 65%;
+  }
+}
+
+.form__file {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid $color-blue-var;
+  position: relative;
+  min-width: 300px;
+
+  border-radius: 3px;
+  height: 40px;
+  background: $color-whisper-lightness;
+  cursor: pointer;
+
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 16%;
+
+    width: 17px;
+    height: 20px;
+
+    background-image: url("../img/svg-image/file2.svg");
+    transform: translate(-50%, -50%);
+  }
+}
+
+.form__range {
+  width: 100%;
+  appearance: none;
+  height: 4px;
+  // background: $color-gryie;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    #2f80ed 0%,
+    #2f80ed 75%,
+    $color-gryie 75%,
+    $color-gryie 100%
+  );
+}
+
+.form__range::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #2f80ed;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.form__range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #2f80ed;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.form__submit {
+  width: 100%;
+  max-width: 370px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 40px;
+}
+
+.form__range-text--wrapper {
+  display: flex;
+}
+

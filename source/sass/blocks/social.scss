@@ -1,0 +1,141 @@
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  // max-width: 210px;
+  padding: 0;
+
+  list-style: none;
+
+  gap: 38px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.social__link {
+  position: relative;
+
+  display: block;
+  padding: 24px;
+
+  background-color: $color-seagull;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  &--vk {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+
+      width: 24px;
+      height: 14px;
+
+      background-image: url("../img/svg-image/vk-icon-mobile.svg");
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &--telegram {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+
+      width: 22px;
+      height: 18px;
+
+      background-image: url("../img/svg-image/telegram-icon-mobile.svg");
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &--youtube {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+
+      width: 20px;
+      height: 14px;
+
+      background-image: url("../img/svg-image/youtube-icon-mobile.svg");
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  &:hover {
+    background-color: $color-shakespeare;
+  }
+
+  &:active {
+    background-color: $color-shakespeare-darknest;
+
+    &::after {
+      opacity: 0.3;
+    }
+  }
+
+  &:focus-visible {
+    outline: 3px $color-seagull solid;
+    outline-offset: 2px;
+  }
+}
+
+.social__link-text {
+  color: $color-gryi;
+  padding-left: 30px;
+  font-weight: 400;
+  font-size: 13px;
+  position: relative;
+
+  &--qiwi {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+
+      width: 20px;
+      height: 20px;
+
+      background-image: url("../img/svg-image/quwi.svg");
+
+      transform: translateY(-50%);
+    }
+  }
+
+  &--yandex {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+
+      width: 20px;
+      height: 20px;
+
+      background-image: url("../img/svg-image/yamon.svg");
+      transform: translateY(-50%);
+    }
+  }
+
+  &--webm {
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+
+      width: 20px;
+      height: 20px;
+
+      background-image: url("../img/svg-image/webm.svg");
+      transform: translateY(-50%);
+    }
+  }
+}
+
